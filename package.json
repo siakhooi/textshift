@@ -46,7 +46,52 @@
         "category": "TextShift",
         "title": "Suffix Lines with ..."
       }
-    ]
+    ],
+    "configuration": {
+      "title": "TextShift",
+      "properties": {
+        "textshift.enableSortAscending": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Sort Lines Ascending command"
+        },
+        "textshift.enableSortDescending": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Sort Lines Descending command"
+        },
+        "textshift.enablePrefixLines": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Prefix Lines command"
+        },
+        "textshift.enableSuffixLines": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable Suffix Lines command"
+        }
+      }
+    },
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "textshift.sortLinesAscending",
+          "when": "textshift.sortLinesAscendingEnabled"
+        },
+        {
+          "command": "textshift.sortLinesDescending",
+          "when": "textshift.sortLinesDescendingEnabled"
+        },
+        {
+          "command": "textshift.prefixLines",
+          "when": "textshift.prefixLinesEnabled"
+        },
+        {
+          "command": "textshift.suffixLines",
+          "when": "textshift.suffixLinesEnabled"
+        }
+      ]
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run package",
