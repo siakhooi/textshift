@@ -50,12 +50,12 @@
     "configuration": {
       "title": "TextShift",
       "properties": {
-        "textshift.enableSortAscending": {
+        "textshift.enableSortLinesAscending": {
           "type": "boolean",
           "default": true,
           "description": "Enable Sort Lines Ascending command"
         },
-        "textshift.enableSortDescending": {
+        "textshift.enableSortLinesDescending": {
           "type": "boolean",
           "default": true,
           "description": "Enable Sort Lines Descending command"
