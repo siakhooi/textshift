@@ -28,7 +28,7 @@ function updateCommands(): void {
     },
     {
       id: "textshift.suffixLines",
-      setting: "enablesuffixLines",
+      setting: "enableSuffixLines",
       context: "textshift.suffixLinesEnabled",
       handler: suffixLines,
     },

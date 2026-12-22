@@ -91,6 +91,71 @@ suite("Extension Test Suite", () => {
     );
   });
 
+  suite("command enable settings", () => {
+    const settings = [
+      ["enableSortLinesAscending", "textshift.sortLinesAscending"],
+      ["enableSortLinesDescending", "textshift.sortLinesDescending"],
+      ["enablePrefixLines", "textshift.prefixLines"],
+      ["enableSuffixLines", "textshift.suffixLines"],
+    ] as const;
+
+    async function setSetting(setting: string, value: boolean): Promise<void> {
+      await vscode.workspace
+        .getConfiguration("textshift")
+        .update(setting, value, vscode.ConfigurationTarget.Global);
+      await new Promise((resolve) => setTimeout(resolve, 100));
+    }
+
+    suiteSetup(async () => {
+      const extension = vscode.extensions.getExtension(EXTENSION_ID);
+      assert.ok(extension);
+      await extension.activate();
+      for (const [setting] of settings) {
+        await setSetting(setting, true);
+      }
+    });
+
+    suiteTeardown(async () => {
+      for (const [setting] of settings) {
+        await setSetting(setting, true);
+      }
+    });
+
+    test("commands are registered by default", async () => {
+      const commands = await vscode.commands.getCommands(true);
+      for (const [, command] of settings) {
+        assert.ok(
+          commands.includes(command),
+          `${command} should be registered`,
+        );
+      }
+    });
+
+    test("disabling a setting unregisters the command", async () => {
+      for (const [setting, command] of settings) {
+        await setSetting(setting, false);
+        const commands = await vscode.commands.getCommands(true);
+        assert.ok(
+          !commands.includes(command),
+          `${command} should be unregistered while ${setting} is disabled`,
+        );
+        await setSetting(setting, true);
+      }
+    });
+
+    test("re-enabling a setting registers the command", async () => {
+      for (const [setting, command] of settings) {
+        await setSetting(setting, false);
+        await setSetting(setting, true);
+        const commands = await vscode.commands.getCommands(true);
+        assert.ok(
+          commands.includes(command),
+          `${command} should be registered while ${setting} is enabled`,
+        );
+      }
+    });
+  });
+
   suite("affix commands", () => {
     const windowApi = vscode.window as unknown as {
       showInputBox: typeof vscode.window.showInputBox;
