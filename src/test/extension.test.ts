@@ -103,7 +103,7 @@ suite("Extension Test Suite", () => {
       await vscode.workspace
         .getConfiguration("textshift")
         .update(setting, value, vscode.ConfigurationTarget.Global);
-      await new Promise((resolve) => setTimeout(resolve, 100));
+      await new Promise((resolve) => setTimeout(resolve, 500));
     }
 
     suiteSetup(async () => {
