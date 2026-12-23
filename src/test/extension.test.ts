@@ -99,25 +99,47 @@ suite("Extension Test Suite", () => {
       ["enableSuffixLines", "textshift.suffixLines"],
     ] as const;
 
-    async function setSetting(setting: string, value: boolean): Promise<void> {
+    async function waitForCommand(
+      command: string,
+      expected: boolean,
+      timeout = 5000,
+    ): Promise<void> {
+      const start = Date.now();
+      while (Date.now() - start < timeout) {
+        const commands = await vscode.commands.getCommands(true);
+        if (commands.includes(command) === expected) {
+          return;
+        }
+        await new Promise((resolve) => setTimeout(resolve, 50));
+      }
+      throw new Error(
+        `Timeout wating for ${command} to be ${expected ? "registered" : "unregister"}`,
+      );
+    }
+    async function setSetting(
+      setting: string,
+      command: string,
+      value: boolean,
+    ): Promise<void> {
       await vscode.workspace
         .getConfiguration("textshift")
         .update(setting, value, vscode.ConfigurationTarget.Global);
-      await new Promise((resolve) => setTimeout(resolve, 500));
+
+      await waitForCommand(command, value);
     }
 
     suiteSetup(async () => {
       const extension = vscode.extensions.getExtension(EXTENSION_ID);
       assert.ok(extension);
       await extension.activate();
-      for (const [setting] of settings) {
-        await setSetting(setting, true);
+      for (const [setting, command] of settings) {
+        await setSetting(setting, command, true);
       }
     });
 
     suiteTeardown(async () => {
-      for (const [setting] of settings) {
-        await setSetting(setting, true);
+      for (const [setting, command] of settings) {
+        await setSetting(setting, command, true);
       }
     });
 
@@ -133,20 +155,20 @@ suite("Extension Test Suite", () => {
 
     test("disabling a setting unregisters the command", async () => {
       for (const [setting, command] of settings) {
-        await setSetting(setting, false);
+        await setSetting(setting, command, false);
         const commands = await vscode.commands.getCommands(true);
         assert.ok(
           !commands.includes(command),
           `${command} should be unregistered while ${setting} is disabled`,
         );
-        await setSetting(setting, true);
+        await setSetting(setting, command, true);
       }
     });
 
     test("re-enabling a setting registers the command", async () => {
       for (const [setting, command] of settings) {
-        await setSetting(setting, false);
-        await setSetting(setting, true);
+        await setSetting(setting, command, false);
+        await setSetting(setting, command, true);
         const commands = await vscode.commands.getCommands(true);
         assert.ok(
           commands.includes(command),
