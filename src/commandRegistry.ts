@@ -1,7 +1,7 @@
 import * as vscode from "vscode";
 
 export class CommandRegistry {
-  private commands = new Map<string, vscode.Disposable>();
+  private readonly commands = new Map<string, vscode.Disposable>();
 
   register(id: string, handler: (...args: unknown[]) => unknown): void {
     if (this.commands.has(id)) {

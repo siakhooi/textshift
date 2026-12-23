@@ -55,7 +55,6 @@ export function activate(context: vscode.ExtensionContext): void {
         updateCommands();
       }
     }),
+    commandRegistry,
   );
-
-  context.subscriptions.push(commandRegistry);
 }
