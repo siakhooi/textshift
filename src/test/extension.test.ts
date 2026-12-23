@@ -91,7 +91,7 @@ suite("Extension Test Suite", () => {
     );
   });
 
-  suite("command enable settings", () => {
+  suite("command enable settings", function () {
     this.timeout(15000);
 
     const settings = [
