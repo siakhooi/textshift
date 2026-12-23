@@ -6,10 +6,12 @@ install:
 install-no-scripts:
   npm install --ignore-scripts
 
-test:
+format:
   just set-version
   npm run format
   npm run lint
+
+test: format
   npm run compile
   npm run test:coverage
 

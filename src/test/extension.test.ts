@@ -129,10 +129,10 @@ suite("Extension Test Suite", () => {
 
       await waitForCommand(command, value);
     }
-    async function resetSettings(): Promise<void>{
+    async function resetSettings(): Promise<void> {
       const config = vscode.workspace.getConfiguration("textshift");
-      for(const [setting, command] of settings){
-        if(config.get<boolean>(setting, true) !== true){
+      for (const [setting, command] of settings) {
+        if (config.get<boolean>(setting, true) !== true) {
           await setSetting(setting, command, true);
         }
       }
