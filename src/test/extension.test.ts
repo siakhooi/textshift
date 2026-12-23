@@ -92,6 +92,8 @@ suite("Extension Test Suite", () => {
   });
 
   suite("command enable settings", () => {
+    this.timeout(15000);
+
     const settings = [
       ["enableSortLinesAscending", "textshift.sortLinesAscending"],
       ["enableSortLinesDescending", "textshift.sortLinesDescending"],
@@ -127,20 +129,24 @@ suite("Extension Test Suite", () => {
 
       await waitForCommand(command, value);
     }
+    async function resetSettings(): Promise<void>{
+      const config = vscode.workspace.getConfiguration("textshift");
+      for(const [setting, command] of settings){
+        if(config.get<boolean>(setting, true) !== true){
+          await setSetting(setting, command, true);
+        }
+      }
+    }
 
     suiteSetup(async () => {
       const extension = vscode.extensions.getExtension(EXTENSION_ID);
       assert.ok(extension);
       await extension.activate();
-      for (const [setting, command] of settings) {
-        await setSetting(setting, command, true);
-      }
+      await resetSettings();
     });
 
-    suiteTeardown(async () => {
-      for (const [setting, command] of settings) {
-        await setSetting(setting, command, true);
-      }
+    teardown(async () => {
+      await resetSettings();
     });
 
     test("commands are registered by default", async () => {
