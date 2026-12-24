@@ -1,20 +1,60 @@
 import * as vscode from "vscode";
 import { sortLinesAscending, sortLinesDescending } from "./sorting";
 import { prefixLines, suffixLines } from "./affix";
+import { CommandRegistry } from "./commandRegistry";
 
-export function activate(context: vscode.ExtensionContext) {
+const commandRegistry = new CommandRegistry();
+
+function updateCommands(): void {
+  const config = vscode.workspace.getConfiguration("textshift");
+  const definitions = [
+    {
+      id: "textshift.sortLinesAscending",
+      setting: "enableSortLinesAscending",
+      context: "textshift.sortLinesAscendingEnabled",
+      handler: sortLinesAscending,
+    },
+    {
+      id: "textshift.sortLinesDescending",
+      setting: "enableSortLinesDescending",
+      context: "textshift.sortLinesDescendingEnabled",
+      handler: sortLinesDescending,
+    },
+    {
+      id: "textshift.prefixLines",
+      setting: "enablePrefixLines",
+      context: "textshift.prefixLinesEnabled",
+      handler: prefixLines,
+    },
+    {
+      id: "textshift.suffixLines",
+      setting: "enableSuffixLines",
+      context: "textshift.suffixLinesEnabled",
+      handler: suffixLines,
+    },
+  ];
+
+  for (const command of definitions) {
+    const enabled = config.get<boolean>(command.setting, true);
+    if (enabled) {
+      commandRegistry.register(command.id, command.handler);
+    } else {
+      commandRegistry.unregister(command.id);
+    }
+    void vscode.commands.executeCommand("setContext", command.context, enabled);
+  }
+}
+
+export function activate(context: vscode.ExtensionContext): void {
   console.log('Congratulations, your extension "textshift" is now active!');
 
+  updateCommands();
   context.subscriptions.push(
-    vscode.commands.registerCommand(
-      "textshift.sortLinesAscending",
-      sortLinesAscending,
-    ),
-    vscode.commands.registerCommand(
-      "textshift.sortLinesDescending",
-      sortLinesDescending,
-    ),
-    vscode.commands.registerCommand("textshift.prefixLines", prefixLines),
-    vscode.commands.registerCommand("textshift.suffixLines", suffixLines),
+    vscode.workspace.onDidChangeConfiguration((event) => {
+      if (event.affectsConfiguration("textshift")) {
+        updateCommands();
+      }
+    }),
+    commandRegistry,
   );
 }
