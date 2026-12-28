@@ -1,8 +1,8 @@
 {
   "name": "textshift",
-  "displayName": "TextShift",
+  "displayName": "%extension.displayName%",
   "publisher": "siakhooi",
-  "description": "Text Processing Commands",
+  "description": "%extension.description%",
   "version": "0.3.0",
   "icon": "images/icon.png",
   "repository": {
