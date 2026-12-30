@@ -30,27 +30,27 @@
     "commands": [
       {
         "command": "textshift.sortLinesAscending",
-        "category": "TextShift",
+        "category": "%extension.displayName%",
         "title": "%command.sortLinesAscending%"
       },
       {
         "command": "textshift.sortLinesDescending",
-        "category": "TextShift",
+        "category": "%extension.displayName%",
         "title": "%command.sortLinesDescending%"
       },
       {
         "command": "textshift.prefixLines",
-        "category": "TextShift",
+        "category": "%extension.displayName%",
         "title": "%command.prefixLines%"
       },
       {
         "command": "textshift.suffixLines",
-        "category": "TextShift",
+        "category": "%extension.displayName%",
         "title": "%command.suffixLines%"
       }
     ],
     "configuration": {
-      "title": "TextShift",
+      "title": "%extension.displayName%",
       "properties": {
         "textshift.enableSortLinesAscending": {
           "type": "boolean",
