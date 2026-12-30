@@ -1,4 +1,12 @@
 {
   "extension.displayName": "TextShift",
-  "extension.description": "一組實用的 Visual Studio Code 文字處理命令。"
+  "extension.description": "一組實用的 Visual Studio Code 文字處理命令。",
+  "command.sortLinesAscending": "升序排列行",
+  "command.sortLinesDescending": "降序排列行",
+  "command.prefixLines": "行前綴...",
+  "command.suffixLines": "行後綴...",
+  "setting.enableSortLinesAscending.description": "啟用升序排列行命令",
+  "setting.enableSortLinesDescending.description": "啟用降序排列行命令",
+  "setting.enablePrefixLines.description": "啟用行前綴命令",
+  "setting.enableSuffixLines.description": "啟用行後綴命令"
 }

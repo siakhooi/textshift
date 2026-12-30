@@ -4,5 +4,9 @@
   "command.sortLinesAscending": "Sort Lines Ascending",
   "command.sortLinesDescending": "Sort Lines Descending",
   "command.prefixLines": "Prefix Lines...",
-  "command.suffixLines": "Suffix Lines..."
+  "command.suffixLines": "Suffix Lines...",
+  "setting.enableSortLinesAscending.description": "Enable Sort Lines Ascending command",
+  "setting.enableSortLinesDescending.description": "Enable Sort Lines Descending command",
+  "setting.enablePrefixLines.description": "Enable Prefix Lines command",
+  "setting.enableSuffixLines.description": "Enable Suffix Lines command"
 }

@@ -1,4 +1,12 @@
 {
   "extension.displayName": "TextShift",
-  "extension.description": "Visual Studio Code-க்கான பயனுள்ள உரை கையாளும் கட்டளைகளின் தொகுப்பு."
+  "extension.description": "Visual Studio Code-க்கான பயனுள்ள உரை கையாளும் கட்டளைகளின் தொகுப்பு.",
+  "command.sortLinesAscending": "வரிசைப்படுத்தப்பட்ட வரிகளை ஏறுவரிசைப்படுத்தவும்",
+  "command.sortLinesDescending": "வரிசைப்படுத்தப்பட்ட வரிகளை இறங்குவரிசைப்படுத்தவும்",
+  "command.prefixLines": "வரிசைகளுக்கு முன்னொட்டு...",
+  "command.suffixLines": "வரிசைகளுக்கு பின்னொட்டு...",
+  "setting.enableSortLinesAscending.description": "வரிசைப்படுத்தப்பட்ட வரிகளை ஏறுவரிசைப்படுத்தும் கட்டளையை இயக்கவும்",
+  "setting.enableSortLinesDescending.description": "வரிசைப்படுத்தப்பட்ட வரிகளை இறங்குவரிசைப்படுத்தும் கட்டளையை இயக்கவும்",
+  "setting.enablePrefixLines.description": "வரிசைகளுக்கு முன்னொட்டு கட்டளையை இயக்கவும்",
+  "setting.enableSuffixLines.description": "வரிசைகளுக்கு பின்னொட்டு கட்டளையை இயக்கவும்"
 }

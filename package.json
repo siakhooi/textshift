@@ -55,22 +55,22 @@
         "textshift.enableSortLinesAscending": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Sort Lines Ascending command"
+          "description": "%setting.enableSortLinesAscending.description%"
         },
         "textshift.enableSortLinesDescending": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Sort Lines Descending command"
+          "description": "%setting.enableSortLinesDescending.description%"
         },
         "textshift.enablePrefixLines": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Prefix Lines command"
+          "description": "%setting.enablePrefixLines.description%"
         },
         "textshift.enableSuffixLines": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Suffix Lines command"
+          "description": "%setting.enableSuffixLines.description%"
         }
       }
     },

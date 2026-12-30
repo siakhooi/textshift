@@ -4,5 +4,9 @@
   "command.sortLinesAscending": "Isih Baris Secara Menaik",
   "command.sortLinesDescending": "Isih Baris Secara Menurun",
   "command.prefixLines": "Baris Awalan...",
-  "command.suffixLines": "Baris Akhiran..."
+  "command.suffixLines": "Baris Akhiran...",
+  "setting.enableSortLinesAscending.description": "Dayakan arahan Isih Baris Secara Menaik",
+  "setting.enableSortLinesDescending.description": "Dayakan arahan Isih Baris Secara Menurun",
+  "setting.enablePrefixLines.description": "Dayakan arahan Baris Awalan",
+  "setting.enableSuffixLines.description": "Dayakan arahan Baris Akhiran"
 }
