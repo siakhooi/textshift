@@ -31,22 +31,22 @@
       {
         "command": "textshift.sortLinesAscending",
         "category": "TextShift",
-        "title": "Sort Lines Ascending"
+        "title": "%command.sortLinesAscending%"
       },
       {
         "command": "textshift.sortLinesDescending",
         "category": "TextShift",
-        "title": "Sort Lines Descending"
+        "title": "%command.sortLinesDescending%"
       },
       {
         "command": "textshift.prefixLines",
         "category": "TextShift",
-        "title": "Prefix Lines with ..."
+        "title": "%command.prefixLines%"
       },
       {
         "command": "textshift.suffixLines",
         "category": "TextShift",
-        "title": "Suffix Lines with ..."
+        "title": "%command.suffixLines%"
       }
     ],
     "configuration": {

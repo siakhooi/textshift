@@ -1,4 +1,8 @@
 {
   "extension.displayName": "TextShift",
-  "extension.description": "Koleksi arahan manipulasi teks yang berguna untuk Visual Studio Code."
+  "extension.description": "Koleksi arahan manipulasi teks yang berguna untuk Visual Studio Code.",
+  "command.sortLinesAscending": "Isih Baris Secara Menaik",
+  "command.sortLinesDescending": "Isih Baris Secara Menurun",
+  "command.prefixLines": "Baris Awalan...",
+  "command.suffixLines": "Baris Akhiran..."
 }

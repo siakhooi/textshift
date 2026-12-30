@@ -1,4 +1,8 @@
 {
   "extension.displayName": "TextShift",
-  "extension.description": "A collection of handy text manipulation commands for Visual Studio Code."
+  "extension.description": "A collection of handy text manipulation commands for Visual Studio Code.",
+  "command.sortLinesAscending": "Sort Lines Ascending",
+  "command.sortLinesDescending": "Sort Lines Descending",
+  "command.prefixLines": "Prefix Lines...",
+  "command.suffixLines": "Suffix Lines..."
 }
