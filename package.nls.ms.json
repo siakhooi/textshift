@@ -8,5 +8,14 @@
   "setting.enableSortLinesAscending.description": "Dayakan arahan Isih Baris Secara Menaik",
   "setting.enableSortLinesDescending.description": "Dayakan arahan Isih Baris Secara Menurun",
   "setting.enablePrefixLines.description": "Dayakan arahan Baris Awalan",
-  "setting.enableSuffixLines.description": "Dayakan arahan Baris Akhiran"
+  "setting.enableSuffixLines.description": "Dayakan arahan Baris Akhiran",
+  "No active text editor found": "Tiada penyunting teks aktif dijumpai",
+  "Enter the prefix to add to each line": "Masukkan awalan untuk ditambah pada setiap baris",
+  "Enter the suffix to add to each line": "Masukkan akhiran untuk ditambah pada setiap baris",
+  "e.g. TODO: ": "cth. TODO: ",
+  "e.g. <END>": "cth. <END>",
+  "Add Prefix": "Tambah Awalan",
+  "Add Suffix": "Tambah Akhiran",
+  "Prefix must not exceed {0} characters": "Awalan tidak boleh melebihi {0} aksara",
+  "Suffix must not exceed {0} characters": "Akhiran tidak boleh melebihi {0} aksara"
 }

@@ -8,5 +8,14 @@
   "setting.enableSortLinesAscending.description": "启用升序排列行命令",
   "setting.enableSortLinesDescending.description": "启用降序排列行命令",
   "setting.enablePrefixLines.description": "启用行前缀命令",
-  "setting.enableSuffixLines.description": "启用行后缀命令"
+  "setting.enableSuffixLines.description": "启用行后缀命令",
+  "No active text editor found": "未找到活动的文本编辑器",
+  "Enter the prefix to add to each line": "输入要添加到每行的前缀",
+  "Enter the suffix to add to each line": "输入要添加到每行的后缀",
+  "e.g. TODO: ": "例如 TODO: ",
+  "e.g. <END>": "例如 <END>",
+  "Add Prefix": "添加前缀",
+  "Add Suffix": "添加后缀",
+  "Prefix must not exceed {0} characters": "前缀不得超过 {0} 个字符",
+  "Suffix must not exceed {0} characters": "后缀不得超过 {0} 个字符"
 }
