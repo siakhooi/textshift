@@ -4,7 +4,9 @@ import { getEol } from "./document_eol";
 async function sortLinesAscending() {
   const editor = vscode.window.activeTextEditor;
   if (!editor) {
-    vscode.window.showInformationMessage("No active text editor found");
+    vscode.window.showInformationMessage(
+      vscode.l10n.t("No active text editor found"),
+    );
     return;
   }
 
@@ -23,7 +25,9 @@ async function sortLinesAscending() {
 async function sortLinesDescending() {
   const editor = vscode.window.activeTextEditor;
   if (!editor) {
-    vscode.window.showInformationMessage("No active text editor found");
+    vscode.window.showInformationMessage(
+      vscode.l10n.t("No active text editor found"),
+    );
     return;
   }
 

@@ -1,0 +1,21 @@
+{
+  "extension.displayName": "TextShift",
+  "extension.description": "A collection of handy text manipulation commands for Visual Studio Code.",
+  "command.sortLinesAscending": "Sort Lines Ascending",
+  "command.sortLinesDescending": "Sort Lines Descending",
+  "command.prefixLines": "Prefix Lines...",
+  "command.suffixLines": "Suffix Lines...",
+  "setting.enableSortLinesAscending.description": "Enable Sort Lines Ascending command",
+  "setting.enableSortLinesDescending.description": "Enable Sort Lines Descending command",
+  "setting.enablePrefixLines.description": "Enable Prefix Lines command",
+  "setting.enableSuffixLines.description": "Enable Suffix Lines command",
+  "No active text editor found": "No active text editor found",
+  "Enter the prefix to add to each line": "Enter the prefix to add to each line",
+  "Enter the suffix to add to each line": "Enter the suffix to add to each line",
+  "e.g. TODO: ": "e.g. TODO: ",
+  "e.g. <END>": "e.g. <END>",
+  "Add Prefix": "Add Prefix",
+  "Add Suffix": "Add Suffix",
+  "Prefix must not exceed {0} characters": "Prefix must not exceed {0} characters",
+  "Suffix must not exceed {0} characters": "Suffix must not exceed {0} characters"
+}

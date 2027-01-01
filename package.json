@@ -1,8 +1,8 @@
 {
   "name": "textshift",
-  "displayName": "TextShift",
+  "displayName": "%extension.displayName%",
   "publisher": "siakhooi",
-  "description": "Text Processing Commands",
+  "description": "%extension.description%",
   "version": "0.3.0",
   "icon": "images/icon.png",
   "repository": {
@@ -30,47 +30,47 @@
     "commands": [
       {
         "command": "textshift.sortLinesAscending",
-        "category": "TextShift",
-        "title": "Sort Lines Ascending"
+        "category": "%extension.displayName%",
+        "title": "%command.sortLinesAscending%"
       },
       {
         "command": "textshift.sortLinesDescending",
-        "category": "TextShift",
-        "title": "Sort Lines Descending"
+        "category": "%extension.displayName%",
+        "title": "%command.sortLinesDescending%"
       },
       {
         "command": "textshift.prefixLines",
-        "category": "TextShift",
-        "title": "Prefix Lines with ..."
+        "category": "%extension.displayName%",
+        "title": "%command.prefixLines%"
       },
       {
         "command": "textshift.suffixLines",
-        "category": "TextShift",
-        "title": "Suffix Lines with ..."
+        "category": "%extension.displayName%",
+        "title": "%command.suffixLines%"
       }
     ],
     "configuration": {
-      "title": "TextShift",
+      "title": "%extension.displayName%",
       "properties": {
         "textshift.enableSortLinesAscending": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Sort Lines Ascending command"
+          "description": "%setting.enableSortLinesAscending.description%"
         },
         "textshift.enableSortLinesDescending": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Sort Lines Descending command"
+          "description": "%setting.enableSortLinesDescending.description%"
         },
         "textshift.enablePrefixLines": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Prefix Lines command"
+          "description": "%setting.enablePrefixLines.description%"
         },
         "textshift.enableSuffixLines": {
           "type": "boolean",
           "default": true,
-          "description": "Enable Suffix Lines command"
+          "description": "%setting.enableSuffixLines.description%"
         }
       }
     },

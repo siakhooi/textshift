@@ -1,4 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import * as vscode from "vscode";
 
 const vscodeMocks = vi.hoisted(() => {
   const showInformationMessage = vi.fn();
@@ -11,6 +12,7 @@ const vscodeMocks = vi.hoisted(() => {
       return Promise.resolve(true);
     },
   );
+  const l10n={ t: vi.fn((message: string, ...args: (string | number)[]) => message.replace(/\{(\d)\}/g,(_, idenx)=>String (args[parseInt(idenx)]))) };
 
   let activeTextEditor: {
     document: { getText: typeof getText };
@@ -24,6 +26,7 @@ const vscodeMocks = vi.hoisted(() => {
     replace,
     getText,
     edit,
+    l10n,
     setActiveTextEditor(editor: typeof activeTextEditor) {
       activeTextEditor = editor;
     },
@@ -45,6 +48,7 @@ vi.mock("vscode", () => ({
     LF: 1,
     CRLF: 2,
   },
+  l10n: vscodeMocks.l10n,
 }));
 
 import { prefixLines, suffixLines } from "../src/affix";

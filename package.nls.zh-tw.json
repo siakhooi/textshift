@@ -1,0 +1,21 @@
+{
+  "extension.displayName": "TextShift",
+  "extension.description": "一組實用的 Visual Studio Code 文字處理命令。",
+  "command.sortLinesAscending": "升序排列行",
+  "command.sortLinesDescending": "降序排列行",
+  "command.prefixLines": "行前綴...",
+  "command.suffixLines": "行後綴...",
+  "setting.enableSortLinesAscending.description": "啟用升序排列行命令",
+  "setting.enableSortLinesDescending.description": "啟用降序排列行命令",
+  "setting.enablePrefixLines.description": "啟用行前綴命令",
+  "setting.enableSuffixLines.description": "啟用行後綴命令",
+  "No active text editor found": "未找到活動的文字編輯器",
+  "Enter the prefix to add to each line": "輸入要添加到每行的前綴",
+  "Enter the suffix to add to each line": "輸入要添加到每行的後綴",
+  "e.g. TODO: ": "例如 TODO: ",
+  "e.g. <END>": "例如 <END>",
+  "Add Prefix": "添加前綴",
+  "Add Suffix": "添加後綴",
+  "Prefix must not exceed {0} characters": "前綴不得超過 {0} 個字元",
+  "Suffix must not exceed {0} characters": "後綴不得超過 {0} 個字元"
+}

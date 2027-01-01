@@ -1,0 +1,21 @@
+{
+  "extension.displayName": "TextShift",
+  "extension.description": "Visual Studio Code-க்கான பயனுள்ள உரை கையாளும் கட்டளைகளின் தொகுப்பு.",
+  "command.sortLinesAscending": "வரிசைப்படுத்தப்பட்ட வரிகளை ஏறுவரிசைப்படுத்தவும்",
+  "command.sortLinesDescending": "வரிசைப்படுத்தப்பட்ட வரிகளை இறங்குவரிசைப்படுத்தவும்",
+  "command.prefixLines": "வரிசைகளுக்கு முன்னொட்டு...",
+  "command.suffixLines": "வரிசைகளுக்கு பின்னொட்டு...",
+  "setting.enableSortLinesAscending.description": "வரிசைப்படுத்தப்பட்ட வரிகளை ஏறுவரிசைப்படுத்தும் கட்டளையை இயக்கவும்",
+  "setting.enableSortLinesDescending.description": "வரிசைப்படுத்தப்பட்ட வரிகளை இறங்குவரிசைப்படுத்தும் கட்டளையை இயக்கவும்",
+  "setting.enablePrefixLines.description": "வரிசைகளுக்கு முன்னொட்டு கட்டளையை இயக்கவும்",
+  "setting.enableSuffixLines.description": "வரிசைகளுக்கு பின்னொட்டு கட்டளையை இயக்கவும்",
+  "No active text editor found": "செயலில் உள்ள உரை தொகுப்பி காணப்படவில்லை",
+  "Enter the prefix to add to each line": "ஒவ்வொரு வரியிலும் சேர்க்க முன்னொட்டைப் பதிவிடவும்",
+  "Enter the suffix to add to each line": "ஒவ்வொரு வரியிலும் சேர்க்க பின்னொட்டைப் பதிவிடவும்",
+  "e.g. TODO: ": "உதாரணம்: TODO: ",
+  "e.g. <END>": "உதாரணம்: <END>",
+  "Add Prefix": "முன்னொட்டு சேர்க்கவும்",
+  "Add Suffix": "பின்னொட்டு சேர்க்கவும்",
+  "Prefix must not exceed {0} characters": "முன்னொட்டு {0} எழுத்துக்களை மீறக்கூடாது",
+  "Suffix must not exceed {0} characters": "பின்னொட்டு {0} எழுத்துக்களை மீறக்கூடாது"
+}

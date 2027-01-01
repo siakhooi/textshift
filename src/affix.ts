@@ -7,17 +7,22 @@ const MAX_SUFFIX_LENGTH = 20;
 async function prefixLines() {
   const editor = vscode.window.activeTextEditor;
   if (!editor) {
-    vscode.window.showInformationMessage("No active text editor found");
+    vscode.window.showInformationMessage(
+      vscode.l10n.t("No active text editor found"),
+    );
     return;
   }
 
   const prefix = await vscode.window.showInputBox({
-    prompt: "Enter the prefix to add to each line",
-    placeHolder: "e.g. TODO: ",
-    title: "Add Prefix",
+    prompt: vscode.l10n.t("Enter the prefix to add to each line"),
+    placeHolder: vscode.l10n.t("e.g. TODO: "),
+    title: vscode.l10n.t("Add Prefix"),
     validateInput: (value) => {
       if (value.length > MAX_PREFIX_LENGTH) {
-        return `Prefix must not exceed ${MAX_PREFIX_LENGTH} characters`;
+        return vscode.l10n.t(
+          "Prefix must not exceed {0} characters",
+          MAX_PREFIX_LENGTH,
+        );
       }
       return null;
     },
@@ -41,17 +46,22 @@ async function prefixLines() {
 async function suffixLines() {
   const editor = vscode.window.activeTextEditor;
   if (!editor) {
-    vscode.window.showInformationMessage("No active text editor found");
+    vscode.window.showInformationMessage(
+      vscode.l10n.t("No active text editor found"),
+    );
     return;
   }
 
   const suffix = await vscode.window.showInputBox({
-    prompt: "Enter the suffix to add to each line",
-    placeHolder: "e.g. <END>",
-    title: "Add Suffix",
+    prompt: vscode.l10n.t("Enter the suffix to add to each line"),
+    placeHolder: vscode.l10n.t("e.g. <END>"),
+    title: vscode.l10n.t("Add Suffix"),
     validateInput: (value) => {
       if (value.length > MAX_SUFFIX_LENGTH) {
-        return `Suffix must not exceed ${MAX_SUFFIX_LENGTH} characters`;
+        return vscode.l10n.t(
+          "Suffix must not exceed {0} characters",
+          MAX_SUFFIX_LENGTH,
+        );
       }
       return null;
     },

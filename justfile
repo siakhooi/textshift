@@ -17,7 +17,7 @@ test: format
 
 test-ext:
   npm run test:extension
-build: test test-ext
+all: test test-ext
   npm run vsix
 
 clean:
